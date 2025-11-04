@@ -1,0 +1,57 @@
+.profile-card {
+  width: 50%;
+  margin: 50px auto;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+  color: #0d47a1;
+  background-color: transparent;
+  margin-bottom: 20px;
+}
+
+.profile-info {
+  text-align: left;
+  margin: 20px auto;
+  width: 80%;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.profile-info p {
+  margin: 8px 0;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.btn-back {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.btn-back:hover {
+  background-color: #0d47a1;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 50px;
+  color: #2196f3;
+}
+
+.error {
+  text-align: center;
+  color: #f44336;
+  margin-top: 50px;
+}

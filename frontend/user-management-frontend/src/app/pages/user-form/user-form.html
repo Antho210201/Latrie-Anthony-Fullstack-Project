@@ -1,0 +1,19 @@
+<h2>{{user.id ? 'Modifier un utilisateur' : 'Créer un utilisateur'}}</h2>
+
+<form (ngSubmit)="save()">
+    <label>Prénom :</label><br/>
+    <input [(ngModel)]="user.firstName" name="firstName" required /><br/>
+
+    <label>Nom :</label><br/>
+    <input [(ngModel)]="user.lastName" name="lastName" required /><br/>
+
+    <label>Email :</label><br/>
+    <input [(ngModel)]="user.email" name="email" type="email" required /><br/>
+
+    <label>Type d'utilisateur :</label><br/>
+    <select [(ngModel)]="user.userType" name="userType">
+        <option *ngFor="let t of types" [ngValue]="t">{{t.name}}</option>
+    </select><br/><br/>
+    <button type="submit">Enregistrer</button>
+    <button type="button" (click)="cancel()">Annuler</button>
+</form>

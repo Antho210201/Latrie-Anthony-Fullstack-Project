@@ -1,0 +1,20 @@
+<div *ngIf="loading" class="loading">Chargement...</div>
+
+<div *ngIf="!loading && user" class="profile-card">
+  <h2>Profil de {{ user.firstName }} {{ user.lastName }}</h2>
+
+  <div class="profile-info">
+    <p><strong>ID :</strong> {{ user.id }}</p>
+    <p><strong>Prénom :</strong> {{ user.firstName }}</p>
+    <p><strong>Nom :</strong> {{ user.lastName }}</p>
+    <p><strong>Email :</strong> {{ user.email }}</p>
+    <p><strong>Type d’utilisateur :</strong> {{ user.userType?.name || 'Non défini' }}</p>
+  </div>
+
+  <button (click)="goBack()" class="btn-back">Retour</button>
+</div>
+
+<div *ngIf="error && !loading" class="error">
+  <p>Impossible de charger le profil de cet utilisateur.</p>
+  <button (click)="goBack()" class="btn-back">Retour</button>
+</div>

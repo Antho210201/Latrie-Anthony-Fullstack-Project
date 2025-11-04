@@ -1,0 +1,25 @@
+<h2>Liste des types d'utilisateurs</h2>
+<a routerLink="/types/new" class="btn-add">+ Ajouter un type</a>
+
+<table border="1" cellpadding="5">
+    <thead>
+        <tr>
+            <th (click)="sort('id')">ID<span [ngClass]="getSortIcon('id')"></span></th>
+            <th (click)="sort('name')">Nom<span [ngClass]="getSortIcon('name')"></span></th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let t of types">
+            <td>{{t.id}}</td>
+            <td>{{t.name}}</td>
+            <td>
+                <div class="action-buttons">
+                    <button (click)="modify(t.id)" class="btn-action edit">Modifier</button>
+                    <button (click)="delete(t.id)" class="btn-action delete">Supprimer</button>
+                </div>
+            </td>
+        </tr> 
+    </tbody>
+</table>
+

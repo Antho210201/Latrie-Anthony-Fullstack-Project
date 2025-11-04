@@ -1,0 +1,86 @@
+h2 {
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-align: center;
+  width: fit-content;
+  margin: 1rem auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+a {
+  color: #3498db;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  margin: 1rem 0;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  cursor: pointer;
+  position: relative;
+  background-color: #e3f2fd;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 10px;
+}
+
+th:hover {
+  background-color: #bbdefb;
+}
+
+.sort-icon::after {
+  content: '⇅';
+  font-size: 0.8em;
+  margin-left: 5px;
+  color: #aaa;
+}
+
+.sort-icon.asc::after {
+  content: '▲';
+  color: #2196f3;
+}
+
+.sort-icon.desc::after {
+  content: '▼';
+  color: #2196f3;
+}
+
+
+.btn-action {
+  margin: 0 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-action.edit { background-color: #4caf50; }
+.btn-action.delete { background-color: #f44336; }
+
+.btn-add {
+  display: inline-block;
+  background-color: #1976d2;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-bottom: 15px;
+}
+
+.btn-add:hover {
+  background-color: #1565c0;
+}

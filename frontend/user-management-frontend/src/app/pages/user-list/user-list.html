@@ -1,0 +1,29 @@
+<h2>Liste des utilisateurs</h2>
+<a routerLink="/users/new" class="btn-add">+ Ajouter un utilisateur</a>
+
+<table border="1" cellpadding="5">
+  <thead>
+    <tr>
+      <th (click)="sort('id')">ID <span [ngClass]="getSortIcon('id')"></span></th>
+      <th (click)="sort('firstName')">Prénom <span [ngClass]="getSortIcon('firstName')"></span></th>
+      <th (click)="sort('lastName')">Nom <span [ngClass]="getSortIcon('lastName')"></span></th>
+      <th (click)="sort('email')">Email <span [ngClass]="getSortIcon('email')"></span></th>
+      <th (click)="sort('userType.name')">Type <span [ngClass]="getSortIcon('userType.name')"></span></th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let u of users">
+      <td>{{u.id}}</td>
+      <td>{{u.firstName}}</td>
+      <td>{{u.lastName}}</td>
+      <td>{{u.email}}</td>
+      <td>{{u.userType?.name}}</td>
+      <td>
+        <button (click)="modify(u.id)" class="btn-action edit">Modifier</button>
+        <button (click)="delete(u.id)" class="btn-action delete">Supprimer</button>
+        <button (click)="viewProfile(u.id)" class="btn-action profile">Profil</button>
+      </td>
+    </tr> 
+  </tbody>
+</table>
